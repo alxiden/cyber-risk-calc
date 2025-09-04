@@ -22,5 +22,6 @@ pub fn calculate_so_risk() {
     let so = ale_before - ale_after - cos;
     println!("");
     println!("Value of Safeguard (So): {}", so);
+    println!("=====================");
     println!("");
 }

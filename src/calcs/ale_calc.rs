@@ -15,6 +15,7 @@ pub fn ale_calculator() -> f64 {
     let ale = sle * aro;
     println!("");
     println!("Annualized Loss Expectancy (ALE): {}", ale);
+    println!("=====================");
     println!("");
     ale
 }
