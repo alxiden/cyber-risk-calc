@@ -2,6 +2,7 @@ mod calcs;
 use calcs::ale_calc::*;
 use calcs::sle_calc::*;
 use calcs::so_calc::*;
+use calcs::risk_matrix::*;
 use std::io;
 
 // Single Loss Expectancy (SLE) = Asset Value (AV) x Exposure Factor (EF)
@@ -31,7 +32,6 @@ fn display_help() {
     println!("   - Annual Cost of Safeguard (CoS): The yearly cost to implement and maintain the safeguard.");
     println!("Follow the prompts to input necessary values for calculations.");
     println!("");
-    menu();
 }
 
 
@@ -39,21 +39,29 @@ fn menu() {
     println!("1. Calculate Single Loss Expectancy (SLE)");
     println!("2. Calculate Annualized Loss Expectancy (ALE)");
     println!("3. Calculate Value of Safeguard (So)");
-    println!("4. Help");
-    println!("5. Exit");
+    println!("4. Calculate Risk Matrix");
+    println!("5. Help");
+    println!("6. Exit");
     let mut option = String::new();
     io::stdin().read_line(&mut option).expect("Failed to read line");
      match option.trim() {
         "1" => { sle_calculator(); },
         "2" => { ale_calculator(); },
         "3" => { calculate_so_risk(); },
-        "4" => { display_help(); },
-        "5" => std::process::exit(0),
+        "4" => { risk_matrix(); },
+        "5" => { display_help(); },
+        "6" => std::process::exit(0),
         _ => println!("Invalid option"),
     }
 }
 
 
 fn main() {
-    menu();
+    println!("");
+    println!("Cyber Risk Calculator");
+    println!("=====================");
+    println!("");
+    loop {
+        menu();
+    }
 }

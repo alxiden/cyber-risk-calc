@@ -14,6 +14,8 @@ pub fn sle_calculator() -> f64 {
     let exposure_factor: f64 = exposure_factor.trim().parse().expect("Invalid input");
 
     let sle = asset_value * exposure_factor;
+    println!("");
     println!("Single Loss Expectancy (SLE): {}", sle);
+    println!("");
     sle
 }

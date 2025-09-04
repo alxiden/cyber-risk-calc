@@ -13,6 +13,8 @@ pub fn ale_calculator() -> f64 {
     let aro: f64 = aro.trim().parse().expect("Invalid input");
 
     let ale = sle * aro;
+    println!("");
     println!("Annualized Loss Expectancy (ALE): {}", ale);
+    println!("");
     ale
 }

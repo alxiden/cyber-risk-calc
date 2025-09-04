@@ -20,5 +20,7 @@ pub fn calculate_so_risk() {
     let cos: f64 = cos.trim().parse().expect("Invalid input");
 
     let so = ale_before - ale_after - cos;
+    println!("");
     println!("Value of Safeguard (So): {}", so);
+    println!("");
 }
